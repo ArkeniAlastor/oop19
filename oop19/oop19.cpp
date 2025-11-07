@@ -13,7 +13,7 @@ int main()
 
 	fs.seekg(0, ios::beg);
 
-	char readbuffer[100];
+	char readbuffer[20];
 	string rez;
 	while (fs)
 	{
