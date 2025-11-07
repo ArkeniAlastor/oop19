@@ -19,10 +19,10 @@ int main()
 	{
 		fs >> readbuffer;
 		rez.append(readbuffer);
+		rez.append(" ");
 	}
-	fs >> readbuffer;
 
-	cout << readbuffer << endl;
+	cout << rez << endl;
 
 	fs.close();
 
