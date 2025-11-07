@@ -13,5 +13,17 @@ int main()
 
 	fs.seekg(0, ios::beg);
 
+	char readbuffer[100];
+	string rez;
+	while (fs)
+	{
+		fs >> readbuffer;
+		rez.append(readbuffer);
+	}
+	fs >> readbuffer;
+
+	cout << readbuffer << endl;
+
+	fs.close();
 
 }
